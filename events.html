@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <title>Events</title>
+        <link rel="stylesheet" type="text/css" href="./css/navbar.css" />
+        <link rel="stylesheet" type="text/css" href="./css/events.css" />
+        <link rel="stylesheet" type="text/css" href="./css/footer.css" />
+    </head>
+
+
+
+
+    <body>
+<!-- JAVASCRIPT MOBILE MENU START -->
+        <Script>
+            document.addEventListener('DOMContentLoaded', function() {
+                document.getElementById('mobile-menu').addEventListener('click', toggleShow)
+            })
+
+            function toggleShow() {
+                var menu = document.getElementById('menu')
+                menu.classList.toggle('show')
+            }
+        </Script>
+<!-- JAVASCRIPT MOBILE MENU END -->
+
+
+
+
+<!-- NAVIGATION BAR START -->
+        <header>
+        <!-- Make logo image link back to the home page -->
+        <h1 class="brand">
+            <a href="index.html">
+                <img src="img/SASE_Logo.webp" alt="SASE Logo">
+            </a>
+        </h1>
+
+        <!-- Mobile hamburger menu -->
+        <span class="mobile-menu" id="mobile-menu">&#8801;</span>
+
+        <nav>
+            <ul class="menu" id="menu">
+                <li class="nav-item"><a href="index.html">HOME</a></li>
+
+                <li class="nav-item-dropdown">
+                    <a href="#">ABOUT</a>
+                    <ul class="submenu">
+                        <li><a href="who-we-are.html">WHO WE ARE</a></li>
+                        <li><a href="eboard.html">E-BOARD</a></li>
+                    </ul>
+                </li>
+
+                <li class="nav-item"><a href="events.html">EVENTS</a></li>
+
+                <li class="nav-item-dropdown">
+                    <a href="#">CONTACT</a> 
+                    <ul class="submenu">
+                        <li><a href="alumni.html">ALUMNI</a></li>
+                        <li><a href="partner.html">PARTNER WITH US</a></li>
+                        <li><a href="join.html">JOIN SASE</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </nav>
+        </header>
+<!-- NAVIGATION BAR END -->
+
+
+
+
+<!-- MAIN START -->
+        <main>
+            <div class="events-container">
+
+                <!-- Left Side Calendar + Slideshow -->
+                <div class="left-side">
+                    <h1>Upcoming Events</h1>
+
+                    <p>
+                        Join us for our upcoming events throughout the semester.
+                        We host professional events, social events, and networking
+                        opportunities. Check the calendar below for upcoming dates.
+                    </p>
+
+                    <!-- Calendar -->
+                    <div class="calendar">
+                        <iframe 
+                            src="https://calendar.google.com/calendar/embed?src=en.usa%23holiday%40group.v.calendar.google.com"
+                            scrolling="no">
+                        </iframe>
+                    </div>
+
+                    <h2 class="past-events-title">Past Events</h2>
+
+                    <!-- Slideshow Section-->
+                    <div class="slideshow-section">
+                        <div class="slideshow-container">
+                            <div class="slide fade">
+                                <div class="slide-num">1 / 3</div>
+                                <img 
+                                    src="img/SASE_Snowed_In_F25.png" 
+                                    alt="Snowed In"
+                                />
+                                <div class="caption-text">Snowed In Fall 2025</div>
+                            </div>
+
+                            <div class="slide fade">
+                                <div class="slide-num">2 / 3</div>
+                                <img 
+                                    src="img/SASE_Holi_S26.png" 
+                                    alt="Holi"
+                                />
+                                <div class="caption-text">Holi Spring 2026</div>
+                            </div>
+
+                            <div class="slide fade">
+                                <div class="slide-num">3 / 3</div>
+                                <img 
+                                    src="img/SASE_Mid_Autumn_F25.png" 
+                                    alt="Mid Autumn Festival"
+                                />
+                                <div class="caption-text">Mid Autumn Festival Fall 2025</div>
+                            </div>
+                            
+                            <!-- Next and previous buttons -->
+                            <a class="prev" onclick="plusSlides(-1)">&#10094;</a>
+                            <a class="next" onclick="plusSlides(1)">&#10095;</a>
+                        </div>
+
+                        <!-- Three dots on the bottom of the slideshow -->
+                        <div class="dots-container">
+                            <span class="dot" onclick="currentSlide(1)"></span>
+                            <span class="dot" onclick="currentSlide(2)"></span>
+                            <span class="dot" onclick="currentSlide(3)"></span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right side Instagram Post -->
+                <div class="right-side">
+                    <h2>Announcement</h2>
+
+                    <div class="instagram-post">
+                        <blockquote class="instagram-media"
+                            data-instgrm-captioned
+                            data-instgrm-permalink="https://www.instagram.com/p/DWHQID8Dvk-/?utm_source=ig_embed&amp;utm_campaign=loading"
+                            data-instgrm-version="14">
+                        </blockquote>
+                    </div>
+
+                    <a href="https://engage.nyu.edu/event/12314144" class="rsvp-button" target="_blank">
+                        RSVP Here
+                    </a>
+                </div>
+
+            </div>
+            
+            <script async src="//www.instagram.com/embed.js"></script>
+        </main>
+<!-- MAIN END -->
+
+
+
+
+<!-- FOOTER START -->
+        <footer class="footer">
+            <div class="footer-container">
+                <!-- Column 1: About -->
+                <div class="footer-column">
+                    <h3>SASE NYU</h3>
+                    <p>Empowering students in STEM</p>
+                    <p>Brooklyn, New York</p>
+                </div>
+
+                <!-- Column 2: Quick Page Links -->
+                <div class="footer-column">
+                    <h3>Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="who-we-are.html">Who We Are</a></li>
+                        <li><a href="eboard.html">E-Board</a></li>
+                        <li><a href="events.html">Events</a></li>
+                        <li><a href="alumni.html">Alumni</a></li>
+                        <li><a href="partner.html">Partner With Us</a></li>
+                        <li><a href="join.html">Join Sase</a></li>
+                    </ul>
+                </div>
+
+                <!-- Column 3: Contact Links-->
+                <div class="footer-column">
+                    <h3>Contact</h3>
+                    <p>Email: <a href="mailto:tandon-sase@nyu.edu">tandon-sase@nyu.edu</a></p>
+                    <p><a href="https://engage.nyu.edu/organization/society-of-asian-scientists-and-engineers" target="_blank">NYU Engage</a></p>
+                    <p><a href="https://linktr.ee/sasenyu" target="_blank">Linktree</a></p>
+                    <p>Instagram: <a href="https://www.instagram.com/tandonsase" target="_blank">@tandonsase</a></p>
+                </div>
+
+            </div>
+
+            <!-- Bottom Bar -->
+            <div class="footer-bottom">
+                <p>© 2026 NYU SASE. All rights reserved.</p>
+            </div>
+        </footer>
+<!-- FOOTER END -->
+
+
+
+
+<!-- JAVASCRIPT SLIDESHOW GALLERY START -->
+        <script>
+        let slideIndex = 1;
+        showSlides(slideIndex);
+
+        // Next/previous controls
+        function plusSlides(n) {
+        showSlides(slideIndex += n);
+        }
+
+        // Thumbnail image controls
+        function currentSlide(n) {
+        showSlides(slideIndex = n);
+        }
+
+        function showSlides(n) {
+        let i;
+        let slides = document.getElementsByClassName("slide");
+        let dots = document.getElementsByClassName("dot");
+        if (n > slides.length) {slideIndex = 1}
+        if (n < 1) {slideIndex = slides.length}
+        for (i = 0; i < slides.length; i++) {
+            slides[i].style.display = "none";
+        }
+        for (i = 0; i < dots.length; i++) {
+            dots[i].className = dots[i].className.replace(" active", "");
+        }
+        slides[slideIndex-1].style.display = "block";
+        dots[slideIndex-1].className += " active";
+        }
+        </script>
+<!-- JAVASCRIPT SLIDESHOW GALLERY END -->
+
+
+
+
+    </body>
+</html>

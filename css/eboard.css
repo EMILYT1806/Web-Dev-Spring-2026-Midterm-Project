@@ -1,0 +1,134 @@
+@import url(vars.css);
+
+/* GLOBAL */
+* {
+  box-sizing: border-box;
+  /* outline: 1px solid red; */
+}
+
+body {
+  margin: 0;
+  font-family: Helvetica, Arial, sans-serif;
+}
+
+img {
+  width: 100%;
+  height: auto;
+}
+
+
+
+
+/* Eboard Grid Layout */
+.eboard-heading {
+    text-align: center;
+    font-size: 40px;
+    margin-top: 40px;
+    margin-bottom: 60px;
+    letter-spacing: 2px;
+    font-family: var(--ff-heading);
+    color: var(--c-navy);
+}
+
+.eboard-container {
+    width: 80%;
+    margin: auto;
+    text-align: center;
+}
+
+.row {
+    display: grid;
+    gap: 150px;
+    margin-bottom: 60px;
+}
+
+.two-members {
+    grid-template-columns: repeat(2, 250px);
+    justify-content: center;
+}
+
+.three-members {
+    grid-template-columns: repeat(3, 250px);
+    justify-content: center;
+}
+
+.member {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.member img {
+    width: 250px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin: 10px 0;
+}
+
+.role {
+    text-align: center;
+    font-weight: bold;
+    letter-spacing: 1px;
+    font-size: 20px;
+    color: var(--c-navy);
+    font-family: var(--ff-heading);
+}
+
+.name {
+    font-size: 20px;
+    margin: 5px 0;
+    color: var(--c-text);
+    font-family: var(--ff-body);
+}
+
+.info {
+    text-align: center;
+    font-size: 18px;
+    color: var(--c-secondary);
+    font-family: var(--ff-body);
+}
+
+
+
+
+/* MEDIA QUERIES START */
+@media screen and (max-width: 768px){
+  .eboard-heading {
+      font-size: 28px;
+      margin-top: 30px;
+      margin-bottom: 40px;
+  }
+
+  .eboard-container {
+      width: 95%;
+  }
+
+  .row {
+      gap: 40px;
+      margin-bottom: 40px;
+  }
+
+  .two-members,
+  .three-members {
+      grid-template-columns: 1fr;
+  }
+
+  .member img {
+      width: 180px;
+      height: 180px;
+  }
+
+  .role {
+      font-size: 18px;
+  }
+
+  .name {
+      font-size: 18px;
+  }
+
+  .info {
+      font-size: 16px;
+  }
+}
+/* MEDIA QUERIES END */

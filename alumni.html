@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <title>Alumni</title>
+        <link rel="stylesheet" type="text/css" href="./css/navbar.css" />
+        <link rel="stylesheet" type="text/css" href="./css/alumni.css" />
+        <link rel="stylesheet" type="text/css" href="./css/footer.css" />
+    </head>
+
+
+
+
+    <body>
+<!-- JAVASCRIPT MOBILE MENU START -->
+        <Script>
+            document.addEventListener('DOMContentLoaded', function() {
+                document.getElementById('mobile-menu').addEventListener('click', toggleShow)
+            })
+
+            function toggleShow() {
+                var menu = document.getElementById('menu')
+                menu.classList.toggle('show')
+            }
+        </Script>
+<!-- JAVASCRIPT MOBILE MENU END -->
+ 
+
+
+
+<!-- NAVIGATION BAR START -->
+        <header>
+        <!-- Make logo image link back to the home page -->
+        <h1 class="brand">
+            <a href="index.html">
+                <img src="img/SASE_Logo.webp" alt="SASE Logo">
+            </a>
+        </h1>
+
+        <!-- Mobile hamburger menu -->
+        <span class="mobile-menu" id="mobile-menu">&#8801;</span>
+
+        <nav>
+            <ul class="menu" id="menu">
+                <li class="nav-item"><a href="index.html">HOME</a></li>
+
+                <li class="nav-item-dropdown">
+                    <a href="#">ABOUT</a>
+                    <ul class="submenu">
+                        <li><a href="who-we-are.html">WHO WE ARE</a></li>
+                        <li><a href="eboard.html">E-BOARD</a></li>
+                    </ul>
+                </li>
+
+                <li class="nav-item"><a href="events.html">EVENTS</a></li>
+
+                <li class="nav-item-dropdown">
+                    <a href="#">CONTACT</a> 
+                    <ul class="submenu">
+                        <li><a href="alumni.html">ALUMNI</a></li>
+                        <li><a href="partner.html">PARTNER WITH US</a></li>
+                        <li><a href="join.html">JOIN SASE</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </nav>
+        </header>
+<!-- NAVIGATION BAR END -->
+
+
+
+
+<!-- MAIN START -->
+        <main>
+            <h1 class="page-title">Alumni</h1>
+
+            <!-- Alumni Section -->
+            <section class="alumni-container">
+
+                <!-- Alumni 1 -->
+                <div class="alumni-row">
+                    <div class="alumni-text">
+                        <h2>Alumni 1</h2>
+                        <p class="alumni-role">President, Class of 2025</p>
+                        <p class="alumni-work">Now at ABC</p>
+
+                        <p class="alumni-message">
+                        SASE was one of the most meaningful parts of my college experience.
+                        The friendships, mentorship, and leadership opportunities shaped who I am today.
+                        Stay involved and take advantage of every opportunity!
+                        </p>
+                    </div>
+
+                    <div class="alumni-image">
+                        <img 
+                            src="img/SASE_Logo.webp" 
+                            alt="Alumni 1 headshot"
+                        />
+                    </div>
+                </div>
+
+                <!-- Alumni 2 (Reversed) -->
+                <div class="alumni-row reverse">
+                    <div class="alumni-text">
+                        <h2>Alumni 2</h2>
+                        <p class="alumni-role">Vice President, Class of 2024</p>
+                        <p class="alumni-work">Now at DEF</p>
+
+                        <p class="alumni-message">
+                        Being part of SASE helped me grow professionally and personally.
+                        I learned leadership, teamwork, and built a network that still supports me today.
+                        </p>
+                    </div>
+
+                    <div class="alumni-image">
+                        <img 
+                            src="img/SASE_Logo.webp" 
+                            alt="Alumni 2 headshot"
+                        />
+                    </div>
+                </div>
+
+                <!-- Alumni 3 -->
+                <div class="alumni-row">
+                    <div class="alumni-text">
+                        <h2>Alumni 3</h2>
+                        <p class="alumni-role">Treasurer, Class of 2023</p>
+                        <p class="alumni-work">Now at GHI</p>
+
+                        <p class="alumni-message">
+                        My advice: get involved early and don't be afraid to apply for leadership.
+                        SASE gave me confidence, friends, and career opportunities.
+                        </p>
+                    </div>
+
+                    <div class="alumni-image">
+                        <img 
+                            src="img/SASE_Logo.webp" 
+                            alt="Alumni 3 headshot"
+                        />
+                    </div>
+                </div>
+            </section>
+        </main>
+<!-- MAIN END -->
+
+
+
+
+<!-- FOOTER START -->
+        <footer class="footer">
+            <div class="footer-container">
+                <!-- Column 1: About -->
+                <div class="footer-column">
+                    <h3>SASE NYU</h3>
+                    <p>Empowering students in STEM</p>
+                    <p>Brooklyn, New York</p>
+                </div>
+
+                <!-- Column 2: Quick Page Links -->
+                <div class="footer-column">
+                    <h3>Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="who-we-are.html">Who We Are</a></li>
+                        <li><a href="eboard.html">E-Board</a></li>
+                        <li><a href="events.html">Events</a></li>
+                        <li><a href="alumni.html">Alumni</a></li>
+                        <li><a href="partner.html">Partner With Us</a></li>
+                        <li><a href="join.html">Join Sase</a></li>
+                    </ul>
+                </div>
+
+                <!-- Column 3: Contact Links-->
+                <div class="footer-column">
+                    <h3>Contact</h3>
+                    <p>Email: <a href="mailto:tandon-sase@nyu.edu">tandon-sase@nyu.edu</a></p>
+                    <p><a href="https://engage.nyu.edu/organization/society-of-asian-scientists-and-engineers" target="_blank">NYU Engage</a></p>
+                    <p><a href="https://linktr.ee/sasenyu" target="_blank">Linktree</a></p>
+                    <p>Instagram: <a href="https://www.instagram.com/tandonsase" target="_blank">@tandonsase</a></p>
+                </div>
+
+            </div>
+
+            <!-- Bottom Bar -->
+            <div class="footer-bottom">
+                <p>© 2026 NYU SASE. All rights reserved.</p>
+            </div>
+        </footer>
+<!-- FOOTER END -->
+
+
+
+
+    </body>
+</html>
